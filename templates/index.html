@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5"><meta name="description" content="A little love story, made just for you.">
+<title>A Little Love Story 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body><div class="floating-hearts" aria-hidden="true"></div>
+<header class="topbar"><a class="brand" href="#home">♡ <span> For my Jannat</span></a>
+<button class="music-toggle" id="musicToggle" type="button"><span id="musicIcon">♫</span><span id="musicLabel">Play music</span></button></header>
+<main>
+<section class="hero section" id="home"><div class="eyebrow">A LITTLE SOMETHING FOR YOU JANNAT✦</div>
+<h1>I made a little<br><em>corner of the world</em><br>just for Jannat.</h1>
+<p class="hero-copy">Because some feelings deserve more than just a message. Take your time, enjoy every little moment, and follow the pink hearts. 💗</p>
+<a class="primary-btn" href="#letter">Open your surprise <span>♡</span></a>
+<div class="hero-art" aria-hidden="true"><div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="heart-big">♥</div><div class="heart-small hs1">♥</div><div class="heart-small hs2">♥</div><div class="art-caption">made with a little extra love</div></div>
+<div class="scroll-note">SCROLL A LITTLE ↓</div></section>
+<section class="section letter-section" id="letter"><div class="section-kicker">01 — FROM MY HEART</div><h2>A letter, <em>just for you.</em></h2><p class="section-intro">A few words that I hope make you smile.  Tap on the Letter</p>
+<button class="envelope" id="openLetter" type="button" aria-label="Open the love letter"><span class="envelope-heart">♥</span><span class="envelope-hint">tap to open</span></button>
+<article class="letter-card" id="letterCard" aria-hidden="true"><div class="letter-top">♡ A NOTE FOR YOU ♡</div><h3>Dear Jannat,</h3>
+<p>There are a thousand little things I could say, but the simplest truth is this: you make ordinary moments feel a little more magical.</p>
+<p>I love the smiles, the conversations, the silly little things, and the feeling that there is always something beautiful to look forward to.</p>
+<p>This page is just a small way to remind you that you are appreciated, thought of, and cared for. No grand words needed — just a genuine feeling, from my heart to yours.</p>
+<p class="letter-sign">With lots of love, <span>♡</span></p></article></section>
+<section class="section questions-section" id="questions"><div class="section-kicker">02 — A LITTLE GAME</div><h2>Can I ask you <em>something?</em></h2><p class="section-intro">There are no wrong answers. Just answer from your heart.</p>
+<div class="question-card"><div class="question-number" id="questionNumber">QUESTION 01 / 03</div><h3 id="questionText"></h3><div class="answer-options" id="answerOptions"></div><p class="answer-feedback" id="answerFeedback" aria-live="polite"></p><button class="next-question" id="nextQuestion" type="button" hidden>Next question →</button></div></section>
+<section class="section memories-section" id="memories"><div class="section-kicker">03 — LITTLE MOMENTS</div><h2>Memories worth <em>keeping.</em></h2><p class="section-intro"></p>
+<div class="memory-grid">
+<figure class="memory-card"><img src="{{ url_for('static', filename='images/jannat.jpeg') }}" alt="Pink photo placeholder"><figcaption>To be continue<span>♡</span></figcaption></figure>
+<figure class="memory-card memory-two"><img src="{{ url_for('static', filename='images/jan.jpeg') }}" alt="Pink photo placeholder"><figcaption>till <span>♡</span></figcaption></figure>
+<figure class="memory-card"><img src="{{ url_for('static', filename='images/jan1.jpeg') }}" alt="Pink photo placeholder"><figcaption>Infinity <span>♡</span></figcaption></figure></div>
+<p class="memory-tip"> <code>I didn't put the image of ours becuase it will be public</code> </p></section>
+<section class="proposal-section section" id="proposal"><div class="section-kicker">04 — THE BIG QUESTION</div><div class="proposal-heart">♥</div>
+<h2>So, here's my<br><em>little question...</em></h2><p class="proposal-copy">Would you like to make more beautiful memories together?</p>
+<div class="proposal-actions"><button class="primary-btn yes-btn" id="yesButton" type="button">Yes, let's make memories! 💗</button><button class="soft-btn" id="thinkButton" type="button">I need a little time</button></div>
+<div class="proposal-result" id="proposalResult" aria-live="polite" hidden><div class="result-hearts">💗 ✨ 💗</div><h3 id="resultTitle"></h3><p id="resultText"></p></div>
+<p class="tiny-note">Whatever your answer, thank you for being here. You deserve to feel special. ♡</p></section>
+</main><footer>Made with <span>♥</span> and a little bit of courage.</footer>
+<audio id="backgroundMusic" loop preload="none"><source src="{{ url_for('static', filename='music/your-song.mp3') }}" type="audio/mpeg"></audio>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script></body></html>
